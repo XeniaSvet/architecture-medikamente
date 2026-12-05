@@ -1,0 +1,541 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="xkkaBn6LUG2Ur-1xWSb5">
+    <mxGraphModel dx="1650" dy="-210" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1" value="Регистрация и запись пациента" vertex="1">
+          <mxGeometry height="30" width="260" x="710" y="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1" value="Приём врача и ведение медкарты" vertex="1">
+          <mxGeometry height="30" width="290" x="723.5" y="1754" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1" value="Лабораторные анализы" vertex="1">
+          <mxGeometry height="30" width="260" x="780" y="2350" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1" value="Оплата услуг и аналитическая отчётность" vertex="1">
+          <mxGeometry height="30" width="350" x="760" y="2970" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-75" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;code dir=&quot;ltr&quot; class=&quot;KDcb0c&quot; style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 14px; margin: 0px; border-bottom: 0.8px solid rgb(44, 46, 53);&quot;&gt;[PII_BASIC]&lt;/code&gt;&lt;span style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt; — ФИО, телефон, email, дата рождения.&lt;/span&gt;&lt;br&gt;&lt;code dir=&quot;ltr&quot; class=&quot;KDcb0c&quot; style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 14px; margin: 0px; border-bottom: 0.8px solid rgb(44, 46, 53);&quot;&gt;[PII_SENSITIVE]&lt;/code&gt;&lt;span style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt; — паспорт, адрес, место работы.&lt;/span&gt;&lt;br&gt;&lt;code dir=&quot;ltr&quot; class=&quot;KDcb0c&quot; style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 14px; margin: 0px; border-bottom: 0.8px solid rgb(44, 46, 53);&quot;&gt;[MED_SECRET]&lt;/code&gt;&lt;span style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt; — диагнозы, хронические болезни, анализы (врачебная тайна).&lt;/span&gt;&lt;br&gt;&lt;code dir=&quot;ltr&quot; class=&quot;KDcb0c&quot; style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 14px; margin: 0px; border-bottom: 0.8px solid rgb(44, 46, 53);&quot;&gt;[FIN_SECRET]&lt;/code&gt;&lt;span style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt; — платежи, чеки, стоимость услуг.&lt;/span&gt;&lt;br&gt;&lt;code dir=&quot;ltr&quot; class=&quot;KDcb0c&quot; style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 14px; margin: 0px; border-bottom: 0.8px solid rgb(44, 46, 53);&quot;&gt;[ANON_UUID]&lt;/code&gt;&lt;span style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt; — обезличенный идентификатор пациента.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="205" width="350" x="-589" y="1310" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-77" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;align=left;verticalAlign=bottom;" value="Зона 1: DMZ / Периметр" vertex="1">
+          <mxGeometry height="440" width="200" x="290" y="1205" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-78" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Пациент &lt;br&gt;(Портал / МП)" vertex="1">
+          <mxGeometry height="50" width="100" y="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-79" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Сотрудник ресепшена" vertex="1">
+          <mxGeometry height="50" width="100" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-81" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="1.1 API Gateway + WAF" vertex="1">
+          <mxGeometry height="100" width="100" x="330" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-82" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;align=left;verticalAlign=bottom;strokeColor=#CC0000;" value="Зона 3:&amp;nbsp;Изолированный контур ПДн — 152-ФЗ УЗ-1/УЗ-2" vertex="1">
+          <mxGeometry height="440" width="330" x="497" y="1205" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-83" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="1.2 PII Vault Service (Токенизация + Crypto-shredding)" vertex="1">
+          <mxGeometry height="120" width="120" x="660" y="1310" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-84" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;left=0;" value="D1: PostgreSQL PII (AES-256 + KMS ключи)" vertex="1">
+          <mxGeometry height="40" width="140" x="650" y="1550" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-85" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;align=left;verticalAlign=bottom;strokeColor=#006600;" value="Зона 2:&amp;nbsp;Core K8s Cluster — Zero Trust" vertex="1">
+          <mxGeometry height="440" width="500" x="840" y="1205" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-86" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;align=left;verticalAlign=bottom;strokeColor=#004C99;" value="Зона 4:&amp;nbsp;Аудит и Аналитика" vertex="1">
+          <mxGeometry height="440" width="239.5" x="1353.5" y="1205" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-87" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="1.3 Booking &amp;amp; CRM Service (OPA RBAC/ABAC)" vertex="1">
+          <mxGeometry height="110" width="110" x="940" y="1315" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-88" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="1.4 Notification Service (Push / Голосовой робот)" vertex="1">
+          <mxGeometry height="110" width="110" x="1210" y="1315" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-89" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;left=0;" value="D2: PostgreSQL Booking (TDE, только patient_uuid)" vertex="1">
+          <mxGeometry height="40" width="150" x="920" y="1560" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-90" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;left=0;" value="D6: Audit Log &amp;amp; SIEM (Elastic + VictoriaMetrics)" vertex="1">
+          <mxGeometry height="40" width="150" x="1400" y="1570" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" c4Description="ФИО, тел, паспорт, анамнез &#xa;[PII_BASIC, PII_SENSITIVE] &#xa;(HTTPS / TLS 1.3)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-91">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-78" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="25ohS7P7l6yP2fKqZ2bP-81">
+            <mxGeometry relative="1" width="240" x="-0.1489" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="110" y="1710" as="sourcePoint" />
+              <mxPoint x="350" y="1710" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Передача ПДн &#xa;[PII_BASIC, PII_SENSITIVE] &#xa;(gRPC / mTLS)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-93">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-81" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="25ohS7P7l6yP2fKqZ2bP-83">
+            <mxGeometry relative="1" width="240" x="0.2381" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="290" y="1650" as="sourcePoint" />
+              <mxPoint x="530" y="1650" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Шифрование AES-256 &#xa;(индивидуальный ключ KMS)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-94">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-83" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="25ohS7P7l6yP2fKqZ2bP-84">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="470" y="1730" as="sourcePoint" />
+              <mxPoint x="710" y="1730" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Суррогатный patient_uuid &#xa;[ANON_UUID] &#xa;(Токенизация)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-95">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-83" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-87">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="690" y="1770" as="sourcePoint" />
+              <mxPoint x="930" y="1770" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Запрос слота &#xa;(врач, филиал, время) &#xa;(OAuth2, Anti-IDOR)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-96">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-81" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="25ohS7P7l6yP2fKqZ2bP-87">
+            <mxGeometry relative="1" width="240" x="-0.2017" as="geometry">
+              <Array as="points">
+                <mxPoint x="380" y="1250" />
+                <mxPoint x="995" y="1250" />
+              </Array>
+              <mxPoint x="610" y="1240" as="sourcePoint" />
+              <mxPoint x="850" y="1240" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Запись приёма по patient_uuid &#xa;(без ПДн)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-97">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-87" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="25ohS7P7l6yP2fKqZ2bP-89">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="850" y="1750" as="sourcePoint" />
+              <mxPoint x="1090" y="1750" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Управление расписанием &#xa;(SSO AD/Keycloak, OPA RBAC)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-98">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-79" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="25ohS7P7l6yP2fKqZ2bP-81">
+            <mxGeometry relative="1" width="240" x="-0.4783" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="120" y="1630" as="sourcePoint" />
+              <mxPoint x="360" y="1630" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Событие записи &#xa;[ANON_UUID] &#xa;(Kafka + SASL/SSL)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-99">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-87" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-88">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="1130" y="1470" as="sourcePoint" />
+              <mxPoint x="1370" y="1470" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Лог доступа к PII &#xa;(обфускация телефона/ФИО)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-101">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-87" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-90">
+            <mxGeometry relative="1" width="240" x="-0.4451" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="995" y="1270" />
+                <mxPoint x="1475" y="1270" />
+              </Array>
+              <mxPoint x="1150" y="1780" as="sourcePoint" />
+              <mxPoint x="1390" y="1780" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" id="25ohS7P7l6yP2fKqZ2bP-102">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-83" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-90">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <Array as="points">
+                <mxPoint x="720" y="1270" />
+                <mxPoint x="1475" y="1270" />
+              </Array>
+              <mxPoint x="790" y="1730" as="sourcePoint" />
+              <mxPoint x="1030" y="1730" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-104" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Пациент &lt;br&gt;(Портал / МП)" vertex="1">
+          <mxGeometry height="50" width="100" x="-16.5" y="2000" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-105" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Врач" vertex="1">
+          <mxGeometry height="50" width="100" x="-16.5" y="1820" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-107" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;align=left;verticalAlign=bottom;" value="Зона 1: DMZ / Периметр" vertex="1">
+          <mxGeometry height="440" width="200" x="293.5" y="1790" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-108" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;align=left;verticalAlign=bottom;strokeColor=#CC0000;" value="Зона 3:&amp;nbsp;Изолированный контур ПДн — 152-ФЗ УЗ-1/УЗ-2" vertex="1">
+          <mxGeometry height="440" width="330" x="1013.5" y="1790" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-109" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;align=left;verticalAlign=bottom;strokeColor=#006600;" value="Зона 2:&amp;nbsp;Core K8s Cluster — Zero Trust" vertex="1">
+          <mxGeometry height="440" width="500" x="503.5" y="1790" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-110" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;align=left;verticalAlign=bottom;strokeColor=#004C99;" value="Зона 4:&amp;nbsp;Аудит и Аналитика" vertex="1">
+          <mxGeometry height="440" width="239.5" x="1353.5" y="1790" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-112" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="2.1 API Gateway + OPA Policy Enforcement" vertex="1">
+          <mxGeometry height="120" width="120" x="333.5" y="1880" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-113" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="2.2 EMR Service (Электронная медкарта)" vertex="1">
+          <mxGeometry height="120" width="120" x="663.5" y="1880" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-114" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;left=0;" value="D3: PostgreSQL EMR (TDE, только patient_uuid)" vertex="1">
+          <mxGeometry height="40" width="150" x="533.5" y="2150" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-115" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;left=0;" value="D4: S3 Object Storage (SSE-KMS, сканы и PDF)" vertex="1">
+          <mxGeometry height="40" width="150" x="773.5" y="2150" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-116" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;left=0;" value="D6: Audit Log &amp;amp; SIEM (Elastic + VictoriaMetrics)" vertex="1">
+          <mxGeometry height="40" width="150" x="1398.25" y="2130" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-118" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="1.2 PII Vault Service (Токенизация + Crypto-shredding)" vertex="1">
+          <mxGeometry height="120" width="120" x="1103.5" y="1880" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" c4Description="Запрос медкарты &#xa;(SSO + mTLS)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-119">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-105" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-112">
+            <mxGeometry relative="1" width="240" x="-0.5942" y="5" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="243.5" y="1845" />
+                <mxPoint x="243.5" y="1940" />
+              </Array>
+              <mxPoint x="43.5" y="2150" as="sourcePoint" />
+              <mxPoint x="283.5" y="2150" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Запрос своих заключений &#xa;(OAuth2, проверка &#xa;token.sub == patient_uuid)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-120">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-104" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-112">
+            <mxGeometry relative="1" width="240" x="-0.5224" y="-5" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="243.5" y="2025" />
+                <mxPoint x="243.5" y="1940" />
+              </Array>
+              <mxPoint x="113.5" y="2070" as="sourcePoint" />
+              <mxPoint x="353.5" y="2070" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Проверка OPA ABAC &#xa;(врач привязан к приёму пациента)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-121">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-112" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="25ohS7P7l6yP2fKqZ2bP-113">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="433.5" y="2070" as="sourcePoint" />
+              <mxPoint x="673.5" y="2070" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Чтение/запись диагнозов и назначений&#xa;[MED_SECRET, ANON_UUID]" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-123">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-113" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.172;entryY=0.026;entryDx=0;entryDy=0;entryPerimeter=0;" target="25ohS7P7l6yP2fKqZ2bP-114">
+            <mxGeometry relative="1" width="240" x="0.4859" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="723.5" y="2030" />
+                <mxPoint x="559.3" y="2030" />
+              </Array>
+              <mxPoint x="693.5" y="2060" as="sourcePoint" />
+              <mxPoint x="933.5" y="2060" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Загрузка PDF/JPG (SSE-KMS) и &#xa;выдача по Presigned URL (TTL 10 мин)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-125">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-113" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-115">
+            <mxGeometry relative="1" width="240" x="0.552" y="-13" as="geometry">
+              <mxPoint y="-1" as="offset" />
+              <Array as="points">
+                <mxPoint x="723.5" y="2030" />
+                <mxPoint x="886" y="2030" />
+              </Array>
+              <mxPoint x="693.5" y="2060" as="sourcePoint" />
+              <mxPoint x="933.5" y="2060" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Запрос ФИО по patient_uuid &#xa;для UI врача (gRPC / mTLS)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-126">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-113" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-118">
+            <mxGeometry relative="1" width="240" x="-0.1875" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="883.5" y="2090" as="sourcePoint" />
+              <mxPoint x="1123.5" y="2090" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Неизменяемый лог чтения/изменения [MED_SECRET] &#xa;+ алерт при аномалиях" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-127">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-113" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-116">
+            <mxGeometry relative="1" width="240" x="-0.107" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="723.5" y="1820" />
+                <mxPoint x="1473.3" y="1820" />
+              </Array>
+              <mxPoint x="923.5" y="2090" as="sourcePoint" />
+              <mxPoint x="1163.5" y="2090" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-129" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;align=left;verticalAlign=bottom;" value="Зона 1: DMZ / Периметр" vertex="1">
+          <mxGeometry height="440" width="380" x="290" y="2400" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-131" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;align=left;verticalAlign=bottom;strokeColor=#006600;" value="Зона 2:&amp;nbsp;Core K8s Cluster — Zero Trust" vertex="1">
+          <mxGeometry height="440" width="316.5" x="683.5" y="2400" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-132" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;align=left;verticalAlign=bottom;strokeColor=#004C99;" value="Зона 4:&amp;nbsp;Аудит и Аналитика" vertex="1">
+          <mxGeometry height="440" width="239.5" x="1013.5" y="2400" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-133" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;align=left;verticalAlign=bottom;" value="Зона 1: DMZ / Периметр" vertex="1">
+          <mxGeometry height="440" width="200" x="280" y="3010" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-135" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;align=left;verticalAlign=bottom;strokeColor=#006600;" value="Зона 2:&amp;nbsp;Core K8s Cluster — Zero Trust" vertex="1">
+          <mxGeometry height="440" width="500" x="490" y="3010" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-136" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;align=left;verticalAlign=bottom;strokeColor=#004C99;" value="Зона 4:&amp;nbsp;Аудит и Аналитика" vertex="1">
+          <mxGeometry height="440" width="239.5" x="1000" y="3010" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-141" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Пациент &lt;br&gt;(Портал / МП)" vertex="1">
+          <mxGeometry height="50" width="100" x="10" y="2625" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-142" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Врач" vertex="1">
+          <mxGeometry height="50" width="100" x="10" y="2470" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-143" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Внешняя лаборатория" vertex="1">
+          <mxGeometry height="50" width="100" x="10" y="2740" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-144" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="3.1 API Gateway" vertex="1">
+          <mxGeometry height="120" width="120" x="413.5" y="2435" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-145" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="3.2 Lab Integration Adapter (Шлюз интеграции, фильтрация PII)" vertex="1">
+          <mxGeometry height="120" width="120" x="414" y="2590" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-146" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="3.3 Lab Service (Управление заказами и результатами)" vertex="1">
+          <mxGeometry height="120" width="120" x="770" y="2435" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-148" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;left=0;" value="D3: PostgreSQL EMR / Lab (TDE, привязка order_uuid ↔ patient_uuid)" vertex="1">
+          <mxGeometry height="40" width="210" x="770" y="2750" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-149" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;left=0;" value="D6: Audit Log &amp;amp; SIEM (Elastic + VictoriaMetrics)" vertex="1">
+          <mxGeometry height="40" width="150" x="1050" y="2760" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-150" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;left=0;" value="D6: Audit Log &amp;amp; SIEM (Elastic + VictoriaMetrics)" vertex="1">
+          <mxGeometry height="40" width="150" x="1060" y="3090" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" c4Description="Назначение анализов &#xa;[MED_SECRET] &#xa;(HTTPS / TLS 1.3, OPA ABAC)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-151">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-142" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="25ohS7P7l6yP2fKqZ2bP-144">
+            <mxGeometry relative="1" width="240" x="-0.341" y="5" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="150" y="2790" as="sourcePoint" />
+              <mxPoint x="390" y="2790" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Создание заявки на исследование &#xa;[ANON_UUID, MED_SECRET]" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-152">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-144" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-146">
+            <mxGeometry relative="1" width="240" x="0.1839" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="453.5" y="2560" as="sourcePoint" />
+              <mxPoint x="693.5" y="2560" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Заказ: только order_uuid, пол, возраст, код теста &#xa;(БЕЗ ФИО и контактов)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-153">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-146" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-145">
+            <mxGeometry relative="1" width="240" x="0.2016" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="610" y="2537.4" />
+                <mxPoint x="610" y="2650" />
+              </Array>
+              <mxPoint x="460" y="2740" as="sourcePoint" />
+              <mxPoint x="700" y="2740" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Результаты анализов по order_uuid &#xa;[MED_SECRET] (mTLS)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-154">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-143" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-145">
+            <mxGeometry relative="1" width="240" x="-0.3556" y="20" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="210" y="2765" />
+                <mxPoint x="210" y="2650" />
+              </Array>
+              <mxPoint x="230" y="2890" as="sourcePoint" />
+              <mxPoint x="470" y="2890" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Валидация схемы и &#xa;сохранение результатов" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-155">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-145" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-146">
+            <mxGeometry relative="1" width="240" x="0.1689" y="22" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="490" y="2870" as="sourcePoint" />
+              <mxPoint x="730" y="2870" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Просмотр своих результатов в МП &#xa;(Anti-IDOR, TLS 1.3)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-157">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-146" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-144">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="470" y="2780" as="sourcePoint" />
+              <mxPoint x="710" y="2780" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Просмотр своих результатов в МП &#xa;(Anti-IDOR, TLS 1.3)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-158">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-144" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-141">
+            <mxGeometry relative="1" width="240" x="0.402" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="180" y="2537.4" />
+                <mxPoint x="180" y="2650" />
+              </Array>
+              <mxPoint x="290" y="2790" as="sourcePoint" />
+              <mxPoint x="530" y="2790" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Аудит доступа к результатам анализов&#xa;[MED_SECRET]" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-159">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-146" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-149">
+            <mxGeometry relative="1" width="240" x="0.4" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="950" y="2820" as="sourcePoint" />
+              <mxPoint x="1190" y="2820" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Сохранение связки &#xa;order_uuid - patient_uuid" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-162">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-146" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-148">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <Array as="points">
+                <mxPoint x="927.5" y="2537.4" />
+              </Array>
+              <mxPoint x="760" y="2750" as="sourcePoint" />
+              <mxPoint x="1000" y="2750" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Запрос по OpenAPI контракту &#xa;(mTLS, валидация тегов — блок утечки PII)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-163">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-145" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-143">
+            <mxGeometry relative="1" width="240" x="-0.2514" y="-17" as="geometry">
+              <mxPoint x="1" y="-1" as="offset" />
+              <mxPoint x="260" y="2750" as="sourcePoint" />
+              <mxPoint x="500" y="2750" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-164" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Пациент &lt;br&gt;(Портал / МП)" vertex="1">
+          <mxGeometry height="50" width="100" x="-10" y="3090" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-165" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Бизнес-аналитик (BI / ML / LLM)" vertex="1">
+          <mxGeometry height="50" width="100" x="1430" y="3155" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-166" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="4.1 API Gateway / Платёжный шлюз" vertex="1">
+          <mxGeometry height="120" width="120" x="300" y="3060" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-167" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="4.2 Billing Service (OPA RBAC)" vertex="1">
+          <mxGeometry height="120" width="120" x="550" y="3060" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-168" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="4.3 Anonymizer ETL Service (Обезличивание + k-anonymity)" vertex="1">
+          <mxGeometry height="140" width="140" x="820" y="3110" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-169" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="ККМ (Сетевая фискализация)" vertex="1">
+          <mxGeometry height="50" width="100" x="560" y="3345" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-170" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;left=0;" value="D5: 1С:Бухгалтерия и Склад (Клиент-сервер PostgreSQL)" vertex="1">
+          <mxGeometry height="40" width="210" x="750" y="3350" as="geometry" />
+        </mxCell>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-171" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;left=0;" value="D7: Data Lake / DWH (ClickHouse + S3)" vertex="1">
+          <mxGeometry height="40" width="150" x="1044.75" y="3290" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" c4Description="Оплата услуги &#xa;[FIN_SECRET, ANON_UUID] &#xa;(HTTPS / TLS 1.3, PCI DSS)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-172">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-164" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-166">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="320" y="3190" as="sourcePoint" />
+              <mxPoint x="560" y="3190" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Проведение платежа &#xa;(проверка прав OPA)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-173">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-166" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-167">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="320" y="3190" as="sourcePoint" />
+              <mxPoint x="560" y="3190" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Запрос на печать/отправку чека &#xa;(TLS)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-174">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-167" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-169">
+            <mxGeometry relative="1" width="240" x="0.3333" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="520" y="3240" as="sourcePoint" />
+              <mxPoint x="760" y="3240" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Событие оплаты и списания ТМЦ &#xa;(Kafka + SASL/SSL, без ручного Excel)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-175">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-167" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-170">
+            <mxGeometry relative="1" width="240" x="0.669" y="-3" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="610" y="3240" />
+                <mxPoint x="802.5" y="3240" />
+              </Array>
+              <mxPoint x="520" y="3240" as="sourcePoint" />
+              <mxPoint x="760" y="3240" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Поток событий &#xa;[FIN_SECRET, MED_SECRET, &#xa;ANON_UUID] &#xa;(CDC / Kafka)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-176">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-167" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-168">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="780" y="3120" />
+                <mxPoint x="780" y="3180" />
+              </Array>
+              <mxPoint x="520" y="3240" as="sourcePoint" />
+              <mxPoint x="760" y="3240" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Обезличенные данные &#xa;(удаление UUID, обобщение &#xa;возраста/адреса — k-anonymity)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-177">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-168" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-171">
+            <mxGeometry relative="1" width="240" x="-0.3328" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="870" y="3240" as="sourcePoint" />
+              <mxPoint x="1110" y="3240" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Витрины для BI, обучение ML и LLM &#xa;(без доступа к ПДн)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-178">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-171" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-165">
+            <mxGeometry relative="1" width="240" x="0.4774" y="20" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="1200" y="3250" as="sourcePoint" />
+              <mxPoint x="1440" y="3250" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Лог финансовых операций и выгрузок &#xa;(обфускация)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-179">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-167" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-150">
+            <mxGeometry relative="1" width="240" x="0.0459" as="geometry">
+              <mxPoint x="930" y="3260" as="sourcePoint" />
+              <mxPoint x="1170" y="3260" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="25ohS7P7l6yP2fKqZ2bP-182" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Кассир" vertex="1">
+          <mxGeometry height="50" width="100" x="-10" y="3240" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" c4Description="Проведение офлайн-оплаты &#xa;(SSO, OPA RBAC)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="25ohS7P7l6yP2fKqZ2bP-183">
+          <mxCell edge="1" parent="1" source="25ohS7P7l6yP2fKqZ2bP-182" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="25ohS7P7l6yP2fKqZ2bP-166">
+            <mxGeometry relative="1" width="240" x="-0.4366" y="15" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="230" y="3360" as="sourcePoint" />
+              <mxPoint x="470" y="3360" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
